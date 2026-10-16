@@ -1,12 +1,10 @@
 package frc.robot;
 
 import static edu.wpi.first.units.Units.Degrees;
-import static edu.wpi.first.units.Units.Volts;
 
 import edu.wpi.first.math.geometry.Rotation2d;
 import edu.wpi.first.math.geometry.Transform2d;
 import edu.wpi.first.units.measure.Angle;
-import edu.wpi.first.units.measure.Voltage;
 import edu.wpi.first.wpilibj.GenericHID;
 import edu.wpi.first.wpilibj.XboxController;
 import edu.wpi.first.wpilibj2.command.Commands;
@@ -155,7 +153,7 @@ public class ButtonBindings {
      * Creates button bindings for the robot.
      */
     public void configureButtonBindings() {
-        final boolean IS_USING_TWO_CONTROLLERS = false;
+        final boolean IS_USING_TWO_CONTROLLERS = true;
         Controller theOperatorControllerIfOverriden = IS_USING_TWO_CONTROLLERS ? operatorController : driverController;
 
         // Driver controller bindings
@@ -221,11 +219,11 @@ public class ButtonBindings {
         //     .onFalse(Commands.runOnce(() -> shooterSubsystem.stateMachine.scheduleStateChange(ShooterState.IDLE)));
 
         driverController
-            .getButtonTrigger(XboxController.Button.kY)
+            .getButtonTrigger(ControlConstants.toggleShoot)
             .whileTrue(shooterSubsystem.setspeedShoot(ShooterSpeeds.HIGHEST));
 
         operatorController
-            .getButtonTrigger(XboxController.Button.kY)
+            .getButtonTrigger(ControlConstants.toggleShoot)
             .whileTrue(shooterSubsystem.setspeedShoot(ShooterSpeeds.HIGHEST));
 
         // theOperatorControllerIfOverriden

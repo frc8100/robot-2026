@@ -3,7 +3,6 @@ package frc.robot;
 import edu.wpi.first.wpilibj.GenericHID;
 import edu.wpi.first.wpilibj.Joystick;
 import edu.wpi.first.wpilibj.XboxController;
-import edu.wpi.first.wpilibj2.command.button.JoystickButton;
 
 /**
  * Declares the key values for different values.
@@ -23,7 +22,7 @@ public class ControlConstants {
     public static final XboxController.Button toggleIntakeDeploy = XboxController.Button.kLeftBumper;
     // public static final XboxController.Button toggleIntakeDeployReverseTest = XboxController.Button.kRightBumper;
 
-    public static final XboxController.Button runIntakeRollers = XboxController.Button.kB;
+    public static final XboxController.Axis runIntakeRollers = XboxController.Axis.kLeftTrigger;
 
     // public static final ButtonBindings.Controller.POVButtonDirection deployClimbButton =
     //     ButtonBindings.Controller.POVButtonDirection.RIGHT;

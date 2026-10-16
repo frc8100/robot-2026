@@ -30,7 +30,6 @@ import com.revrobotics.spark.SparkClosedLoopController;
 import com.revrobotics.spark.SparkClosedLoopController.ArbFFUnits;
 import com.revrobotics.spark.SparkLowLevel.MotorType;
 import com.revrobotics.spark.SparkMax;
-import edu.wpi.first.math.controller.PIDController;
 import edu.wpi.first.math.geometry.Rotation2d;
 import edu.wpi.first.math.kinematics.SwerveModuleState;
 import edu.wpi.first.units.measure.Angle;
@@ -203,6 +202,10 @@ public class ModuleIOSpark implements ModuleIO {
 
     @Override
     public void syncMotorEncoderToAbsoluteEncoder() {
+        if (!turnAbsolutePosition.getStatus().isOK()) {
+            return;
+        }
+
         double absolutePosition = getAngle().getRadians();
         relativeAngleEncoder.setPosition(absolutePosition);
     }

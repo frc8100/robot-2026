@@ -16,7 +16,6 @@ import static edu.wpi.first.units.Units.RadiansPerSecondPerSecond;
 import static edu.wpi.first.units.Units.RotationsPerSecond;
 import static edu.wpi.first.units.Units.Second;
 import static edu.wpi.first.units.Units.Seconds;
-import static edu.wpi.first.units.Units.Volts;
 
 import com.ctre.phoenix6.configs.CANcoderConfiguration;
 import com.ctre.phoenix6.configs.MagnetSensorConfigs;
@@ -31,7 +30,6 @@ import com.revrobotics.spark.config.SparkBaseConfig;
 import com.revrobotics.spark.config.SparkMaxConfig;
 import com.therekrab.autopilot.APConstraints;
 import com.therekrab.autopilot.APProfile;
-import com.therekrab.autopilot.Autopilot;
 import edu.wpi.first.math.Matrix;
 import edu.wpi.first.math.VecBuilder;
 import edu.wpi.first.math.geometry.Pose2d;
@@ -56,13 +54,11 @@ import edu.wpi.first.units.measure.LinearVelocity;
 import edu.wpi.first.units.measure.Mass;
 import edu.wpi.first.units.measure.MomentOfInertia;
 import edu.wpi.first.units.measure.Time;
-import frc.util.SwerveFeedForwards;
 import frc.util.SwerveFeedForwards.LinearForceFeedForwardConstants;
 import frc.util.SwerveFeedForwards.SimpleFeedForwardConstants;
 import frc.util.TunableValue;
 import org.ironmaple.simulation.drivesims.COTS;
 import org.ironmaple.simulation.drivesims.configs.DriveTrainSimulationConfig;
-import org.ironmaple.simulation.drivesims.configs.SwerveModuleSimulationConfig;
 
 /**
  * Contains constants and configurations for the swerve drive (for CAN IDs, see {@link frc.robot.subsystems.swerve.SwerveModuleSpecificConstants})
@@ -165,7 +161,8 @@ public class SwerveConstants {
     // Current limiting
     // TODO: tune these values (https://docs.revrobotics.com/brushless/home/faq#neo-v1.1)
     public static final Current ANGLE_CONTINUOUS_CURRENT_LIMIT = Amps.of(23);
-    public static final Current DRIVE_CONTINUOUS_CURRENT_LIMIT = Amps.of(44);
+    // public static final Current DRIVE_CONTINUOUS_CURRENT_LIMIT = Amps.of(44);
+    public static final Current DRIVE_CONTINUOUS_CURRENT_LIMIT = Amps.of(40);
 
     /**
      * The time to wait after the robot is still before syncing the swerve module encoders.

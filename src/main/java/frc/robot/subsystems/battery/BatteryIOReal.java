@@ -13,7 +13,7 @@ public class BatteryIOReal implements BatteryIO {
     @Override
     public void updateInputs(BatteryIOInputs inputs) {
         // TODO: reduce allocation by reusing existing array
-        inputs.channelCurrentsAmps = powerDistribution.getAllCurrents();
+        // inputs.channelCurrentsAmps = powerDistribution.getAllCurrents();
         inputs.totalCurrentAmps = powerDistribution.getTotalCurrent();
 
         // TODO: Difference between this and RobotController.getBatteryVoltage()?
