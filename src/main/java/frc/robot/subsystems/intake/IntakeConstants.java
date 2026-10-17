@@ -52,10 +52,10 @@ public final class IntakeConstants {
         // Motor properties to prevent over currenting.
         .withMotorInverted(true)
         .withIdleMode(MotorMode.COAST)
-        .withStatorCurrentLimit(Amps.of(50))
+        .withStatorCurrentLimit(Amps.of(58))
         .withVoltageCompensation(Volts.of(11.5))
-        .withClosedLoopRampRate(Seconds.of(0.2))
-        .withOpenLoopRampRate(Seconds.of(0.2));
+        .withClosedLoopRampRate(Seconds.of(0.15))
+        .withOpenLoopRampRate(Seconds.of(0.15));
 
     // sim
     public static final Distance SIM_INTAKE_LENGTH = Inches.of(5);
@@ -65,7 +65,7 @@ public final class IntakeConstants {
     public static final Angle INTAKE_RETRACTED_ANGLE = Degrees.of(70);
     public static final Angle INTAKE_RETRACTED_ANGLE_SETPOINT = INTAKE_RETRACTED_ANGLE.minus(Degrees.of(10));
     // public static final Angle INTAKE_DEPLOYED_ANGLE = Degrees.of(170);
-    public static final Angle INTAKE_DEPLOYED_ANGLE = Radians.of(2.56);
+    public static final Angle INTAKE_DEPLOYED_ANGLE = Radians.of(2.5);
 
     public static final SmartMotorControllerConfig deployMotorConfig = new SmartMotorControllerConfig()
         .withVendorConfig(WrappedSpark.createDefaultSparkMaxConfig())

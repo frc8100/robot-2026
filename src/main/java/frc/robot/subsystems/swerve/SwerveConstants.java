@@ -162,7 +162,7 @@ public class SwerveConstants {
     // TODO: tune these values (https://docs.revrobotics.com/brushless/home/faq#neo-v1.1)
     public static final Current ANGLE_CONTINUOUS_CURRENT_LIMIT = Amps.of(23);
     // public static final Current DRIVE_CONTINUOUS_CURRENT_LIMIT = Amps.of(44);
-    public static final Current DRIVE_CONTINUOUS_CURRENT_LIMIT = Amps.of(40);
+    public static final Current DRIVE_CONTINUOUS_CURRENT_LIMIT = Amps.of(42);
 
     /**
      * The time to wait after the robot is still before syncing the swerve module encoders.
