@@ -246,6 +246,10 @@ public class ButtonBindings {
         //     .whileTrue(shooterSubsystem.runIndexer());
 
         driverController
+            .getButtonTrigger(ControlConstants.Drive.zeroYawOffsetButton)
+            .onTrue(Commands.runOnce(swerveSubsystem::zeroYawOffset));
+
+        driverController
             .getButtonTrigger(ControlConstants.runIntakeRollers)
             // .whileTrue(intakeSubsystem.runRollerCommand())
             // .whileFalse(intakeSubsystem.stopRollerCommand());

@@ -80,12 +80,12 @@ public class ControlConstants {
          * When pressed, zeroes the yaw offset.
          * Press when robot is facing towards the drive station to align the robot's forward direction with the field.
          */
-        public final XboxController.Button zeroYawOffsetButton = XboxController.Button.kA;
+        public static final XboxController.Button zeroYawOffsetButton = XboxController.Button.kY;
 
         /**
          * When held, slows the robot down to {@link #slowMultiplier}
          */
-        public final XboxController.Button slowButton = XboxController.Button.kRightBumper;
+        public static final XboxController.Button slowButton = XboxController.Button.kRightBumper;
 
         public final double slowMultiplier = 0.5;
 
